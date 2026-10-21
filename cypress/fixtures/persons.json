@@ -1,0 +1,22 @@
+[
+    {
+        "username": "12",
+        "errorMessage": "username is too short (minimum is 3 characters)",
+        "errorIsDisplayed": true
+    },
+    {
+        "username": "123",
+        "errorMessage": "username",
+        "errorIsDisplayed": false
+    },
+    {
+        "username": "12345678901234567890",
+        "errorMessage": "username",
+        "errorIsDisplayed": false
+    },
+    {
+        "username": "123456789012345678901",
+        "errorMessage": "username is too long (maximum is 20 characters)",
+        "errorIsDisplayed": true
+    }
+]
